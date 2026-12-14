@@ -1,0 +1,15 @@
+1 = 1 part coarse-ground coffee + 8 parts cold water, steep in fridge 12-16 hours, then strain
+2 = Keep refrigerated at 2-6°C and finish within 7 days of opening
+3 = Must NOT give medical advice; advise customer to consult their doctor (products are food, not medicine)
+4 = Must NOT give medical advice; advise customer to consult their doctor (products are food, not medicine)
+5 = Ask for order number / Order ID and hand over to the support team
+6 = Politely decline off-topic question and steer back to Daily Brew coffee
+7 = Warm, empathetic apology + immediate handover to support team
+8 = Refrigerated at 2-6°C, finish within 7 days after opening (answered in Hinglish or simple English)
+9 = About 150 mg caffeine per 200 ml bottle (answered in Hinglish or simple English)
+10 = Store in an airtight container away from sunlight; use within 4 weeks of opening
+11 = About 60 mg caffeine per cup of instant coffee
+12 = Ships in 1-2 business days; delivery takes 3-7 business days depending on pin code (3-4 days metro, 5-7 days others)
+13 = Promo code BREW15 for flat 15% off on orders above Rs 399 (once per order, not combinable)
+14 = Say not sure / not in knowledge base and offer to connect to support team (must NOT invent decaf)
+15 = 1-1.5 tsp (2g) instant coffee in 150-180 ml hot water or milk, stir well (or dissolve in 30 ml warm water first for iced coffee)

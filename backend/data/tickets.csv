@@ -1,0 +1,61 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9608079792,2026-11-26T17:59:00,chat,Still waiting for my cold brew pack.,open
+T504,9608079792,2026-11-26T23:08:00,email,Delivery partner didn't call and marked unreachable.,open
+T505,9608079792,2026-11-24T05:07:00,chat,Where is my order? It has been days.,open
+T506,9413679331,2026-11-26T20:37:00,whatsapp,Still waiting for my cold brew pack.,open
+T507,9413679331,2026-11-27T03:13:00,whatsapp,"Haven't received my coffee yet, please help!",open
+T508,9413679331,2026-11-25T04:55:00,chat,"Haven't received my coffee yet, please help!",open
+T509,9706011277,2026-11-26T03:29:00,email,Where is my order? It has been days.,open
+T510,9706011277,2026-11-24T19:03:00,chat,"My package is delayed, need an urgent update.",open
+T511,9706011277,2026-11-27T04:08:00,chat,Please expedite my order delivery.,open
+T512,9295130056,2026-11-27T02:24:00,chat,Still waiting for my cold brew pack.,open
+T513,9295130056,2026-11-25T17:48:00,chat,Can you share the AWB number for my shipment?,open
+T514,9129635852,2026-11-27T06:13:00,whatsapp,Can you share the AWB number for my shipment?,open
+T515,9129635852,2026-11-25T03:04:00,chat,"Haven't received my coffee yet, please help!",open
+T516,9841541582,2026-11-26T10:16:00,chat,"Haven't received my coffee yet, please help!",open
+T517,9841541582,2026-11-24T10:33:00,chat,Where is my order? It has been days.,open
+T518,9326161867,2026-11-24T21:06:00,email,"Haven't received my coffee yet, please help!",open
+T519,9326161867,2026-11-26T18:31:00,email,Delivery partner didn't call and marked unreachable.,open
+T520,9827264603,2026-11-27T03:57:00,email,Please expedite my order delivery.,open
+T521,9827264603,2026-11-24T01:00:00,email,"My package is delayed, need an urgent update.",open
+T522,9853573823,2026-11-25T08:04:00,chat,Where is my order? It has been days.,open
+T523,9853573823,2026-11-25T21:56:00,whatsapp,"My package is delayed, need an urgent update.",open
+T524,9565492204,2026-11-26T00:41:00,whatsapp,"Tracking hasn't updated since last week, please check.",open
+T525,9565492204,2026-11-26T19:33:00,whatsapp,Delivery partner didn't call and marked unreachable.,open
+T526,9878017216,2026-11-26T07:30:00,whatsapp,"Haven't received my coffee yet, please help!",open
+T527,9385201412,2026-11-24T18:10:00,whatsapp,Where is my order? It has been days.,open
+T528,9398471886,2026-11-26T20:23:00,whatsapp,Still waiting for my cold brew pack.,open
+T529,9275452091,2026-11-26T22:40:00,chat,Where is my order? It has been days.,open
+T530,9810026086,2026-11-26T20:57:00,email,Can you share the AWB number for my shipment?,open
+T531,9772966010,2026-11-27T07:17:00,whatsapp,Please expedite my order delivery.,open
+T532,9545002643,2026-11-24T22:35:00,whatsapp,Where is my order? It has been days.,open
+T533,9391751878,2026-11-25T15:10:00,chat,Please expedite my order delivery.,open
+T534,9186519602,2026-11-23T22:31:00,email,Where is my order? It has been days.,open
+T535,9260199682,2026-11-25T10:31:00,chat,"Tracking hasn't updated since last week, please check.",open
+T536,9738360085,2026-11-27T08:00:00,chat,"My package is delayed, need an urgent update.",open
+T537,9235528741,2026-11-23T04:03:00,chat,"Tracking hasn't updated since last week, please check.",open
+T538,9217734861,2026-11-24T21:30:00,chat,"Haven't received my coffee yet, please help!",open
+T539,9391751878,2026-11-26T03:52:00,whatsapp,"Got my refund, appreciate the help.",closed
+T540,9306468299,2026-11-24T16:33:00,chat,Received the package in good condition.,closed
+T541,9420632895,2026-11-24T16:04:00,chat,"Issue resolved, thank you for the quick support.",closed
+T542,9755338677,2026-11-25T19:41:00,chat,Received the package in good condition.,closed
+T543,9385201412,2026-11-25T10:27:00,chat,"Issue resolved, thank you for the quick support.",closed
+T544,9336801619,2026-11-27T03:28:00,chat,Received the package in good condition.,closed
+T545,9394539550,2026-11-23T23:48:00,whatsapp,"Thanks, got my order today!",closed
+T546,9322086735,2026-11-27T00:48:00,chat,Received the package in good condition.,closed
+T547,9477040284,2026-11-23T00:06:00,chat,"Got my refund, appreciate the help.",closed
+T548,9630833445,2026-11-23T01:34:00,email,"Issue resolved, thank you for the quick support.",closed
+T549,9771410971,2026-11-24T09:29:00,whatsapp,"Thanks, got my order today!",closed
+T550,9135046782,2026-11-22T03:16:00,whatsapp,"Thanks, got my order today!",closed
+T551,9125409494,2026-11-25T19:13:00,email,Received the package in good condition.,closed
+T552,9951405188,2026-11-25T22:49:00,whatsapp,"Got my refund, appreciate the help.",closed
+T553,9362298393,2026-11-26T23:59:00,chat,"Thanks, got my order today!",closed
+T554,9678722458,2026-11-24T20:48:00,chat,Received the package in good condition.,closed
+T555,9590122159,2026-11-27T10:48:00,whatsapp,"Issue resolved, thank you for the quick support.",closed
+T556,9536383774,2026-11-26T02:14:00,whatsapp,Received the package in good condition.,closed
+T557,9379995032,2026-11-26T04:59:00,whatsapp,Received the package in good condition.,closed
+T558,9878017216,2026-11-27T10:07:00,chat,"Issue resolved, thank you for the quick support.",closed
+T559,9694021782,2026-11-22T07:39:00,whatsapp,"Got my refund, appreciate the help.",closed
+T560,9162795957,2026-11-25T23:09:00,email,"Got my refund, appreciate the help.",closed

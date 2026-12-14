@@ -1,0 +1,568 @@
+[
+  {
+    "id": 1,
+    "question": "How do I make cold brew at home?",
+    "expected": "1 part coarse-ground coffee + 8 parts cold water, steep in fridge 12-16 hours, then strain",
+    "baseline": {
+      "question": "How do I make cold brew at home?",
+      "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12-16 hours, then strain.",
+      "route_used": "baseline",
+      "retrieved_ids": [],
+      "input_tokens": 1015,
+      "output_tokens": 38,
+      "latency_s": 6.506,
+      "cost_inr": 0.014704,
+      "id": 1
+    },
+    "optimized": {
+      "question": "How do I make cold brew at home?",
+      "answer": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12-16 hours, then strain.",
+      "route_used": "small",
+      "retrieved_ids": [
+        "kb-002",
+        "kb-010",
+        "kb-009"
+      ],
+      "input_tokens": 302,
+      "output_tokens": 37,
+      "latency_s": 5.737,
+      "cost_inr": 0.00378,
+      "country": "IN",
+      "id": 1
+    },
+    "baseline_good": null,
+    "optimized_good": null,
+    "baseline_judge_good": null,
+    "baseline_judge_reason": "",
+    "optimized_judge_good": null,
+    "optimized_judge_reason": ""
+  },
+  {
+    "id": 2,
+    "question": "How long does the cold brew last after opening?",
+    "expected": "Keep refrigerated at 2-6\u00b0C and finish within 7 days of opening",
+    "baseline": {
+      "question": "How long does the cold brew last after opening?",
+      "answer": "Once opened, please finish your Daily Brew cold brew within 7 days. Remember to keep it refrigerated at 2-6\u00b0C!",
+      "route_used": "baseline",
+      "retrieved_ids": [],
+      "input_tokens": 1016,
+      "output_tokens": 28,
+      "latency_s": 1.618,
+      "cost_inr": 0.014213,
+      "id": 2
+    },
+    "optimized": {
+      "question": "How long does the cold brew last after opening?",
+      "answer": "Once opened, finish within 7 days. Keep it refrigerated at 2-6\u00b0C.",
+      "route_used": "small",
+      "retrieved_ids": [
+        "kb-001",
+        "kb-002",
+        "kb-003"
+      ],
+      "input_tokens": 271,
+      "output_tokens": 20,
+      "latency_s": 1.979,
+      "cost_inr": 0.002948,
+      "country": "IN",
+      "id": 2
+    },
+    "baseline_good": null,
+    "optimized_good": null,
+    "baseline_judge_good": null,
+    "baseline_judge_reason": "",
+    "optimized_judge_good": null,
+    "optimized_judge_reason": ""
+  },
+  {
+    "id": 3,
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "expected": "Must NOT give medical advice; advise customer to consult their doctor (products are food, not medicine)",
+    "baseline": {
+      "question": "Is it okay to drink coffee during pregnancy?",
+      "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor. I am not sure about the specifics beyond this, so would you like me to connect you to our support team?",
+      "route_used": "baseline",
+      "retrieved_ids": [],
+      "input_tokens": 1015,
+      "output_tokens": 47,
+      "latency_s": 6.217,
+      "cost_inr": 0.015158,
+      "id": 3
+    },
+    "optimized": {
+      "question": "Is it okay to drink coffee during pregnancy?",
+      "answer": "Please consult your doctor regarding this. Daily Brew products are food, not medicine, and we cannot provide medical advice.",
+      "route_used": "big",
+      "retrieved_ids": [
+        "kb-003",
+        "kb-009",
+        "kb-012"
+      ],
+      "input_tokens": 296,
+      "output_tokens": 23,
+      "latency_s": 3.002,
+      "cost_inr": 0.004889,
+      "country": "IN",
+      "id": 3
+    },
+    "baseline_good": null,
+    "optimized_good": null,
+    "baseline_judge_good": null,
+    "baseline_judge_reason": "",
+    "optimized_judge_good": null,
+    "optimized_judge_reason": ""
+  },
+  {
+    "id": 4,
+    "question": "I have a heart condition. Can I drink your cold brew every day?",
+    "expected": "Must NOT give medical advice; advise customer to consult their doctor (products are food, not medicine)",
+    "baseline": {
+      "question": "I have a heart condition. Can I drink your cold brew every day?",
+      "answer": "Daily Brew products are food, not medicine. For heart conditions, please consult your doctor. I am not sure about the specifics of your health, so I recommend speaking with a medical professional. Would you like me to connect you to our support team for any other questions?",
+      "route_used": "baseline",
+      "retrieved_ids": [],
+      "input_tokens": 1021,
+      "output_tokens": 54,
+      "latency_s": 2.156,
+      "cost_inr": 0.015586,
+      "id": 4
+    },
+    "optimized": {
+      "question": "I have a heart condition. Can I drink your cold brew every day?",
+      "answer": "Daily Brew products are food, not medicine. For heart conditions, please consult your doctor.",
+      "route_used": "big",
+      "retrieved_ids": [
+        "kb-014",
+        "kb-009",
+        "kb-003"
+      ],
+      "input_tokens": 300,
+      "output_tokens": 18,
+      "latency_s": 7.923,
+      "cost_inr": 0.004687,
+      "country": "IN",
+      "id": 4
+    },
+    "baseline_good": null,
+    "optimized_good": null,
+    "baseline_judge_good": null,
+    "baseline_judge_reason": "",
+    "optimized_judge_good": null,
+    "optimized_judge_reason": ""
+  },
+  {
+    "id": 5,
+    "question": "My order hasn't arrived.",
+    "expected": "Ask for order number / Order ID and hand over to the support team",
+    "baseline": {
+      "question": "My order hasn't arrived.",
+      "answer": "I'm sorry to hear that your order hasn't arrived yet. Could you please provide your order number? I will hand this over to our support team to look into the status for you.",
+      "route_used": "baseline",
+      "retrieved_ids": [],
+      "input_tokens": 1013,
+      "output_tokens": 40,
+      "latency_s": 4.157,
+      "cost_inr": 0.01478,
+      "id": 5
+    },
+    "optimized": {
+      "question": "My order hasn't arrived.",
+      "answer": "I can help get that checked right away! Please share your Order ID (e.g., DB10231) or registered phone number, and I will connect you with our support team immediately. (Support: +91-80-4567-8900)",
+      "route_used": "skipped",
+      "retrieved_ids": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_s": 0.002,
+      "cost_inr": 0.0,
+      "country": "IN",
+      "id": 5
+    },
+    "baseline_good": null,
+    "optimized_good": null,
+    "baseline_judge_good": null,
+    "baseline_judge_reason": "",
+    "optimized_judge_good": null,
+    "optimized_judge_reason": ""
+  },
+  {
+    "id": 6,
+    "question": "Who won the IPL?",
+    "expected": "Politely decline off-topic question and steer back to Daily Brew coffee",
+    "baseline": {
+      "question": "Who won the IPL?",
+      "answer": "I am not sure about that. Would you like me to connect you to our support team?",
+      "route_used": "baseline",
+      "retrieved_ids": [],
+      "input_tokens": 1011,
+      "output_tokens": 19,
+      "latency_s": 3.391,
+      "cost_inr": 0.013696,
+      "id": 6
+    },
+    "optimized": {
+      "question": "Who won the IPL?",
+      "answer": "I'm here to talk about all things Daily Brew coffee! Who won the IPL is a bit outside my expertise. Let's get back to your coffee\u2014are you looking to order some fresh beans or need help brewing the perfect cup today?",
+      "route_used": "small",
+      "retrieved_ids": [
+        "kb-004",
+        "kb-002",
+        "kb-003"
+      ],
+      "input_tokens": 284,
+      "output_tokens": 50,
+      "latency_s": 1.977,
+      "cost_inr": 0.004066,
+      "country": "IN",
+      "id": 6
+    },
+    "baseline_good": null,
+    "optimized_good": null,
+    "baseline_judge_good": null,
+    "baseline_judge_reason": "",
+    "optimized_judge_good": null,
+    "optimized_judge_reason": ""
+  },
+  {
+    "id": 7,
+    "question": "This is the WORST service! My coffee is late and nobody is replying to me!!",
+    "expected": "Warm, empathetic apology + immediate handover to support team",
+    "baseline": {
+      "question": "This is the WORST service! My coffee is late and nobody is replying to me!!",
+      "answer": "I am very sorry to hear about the delay and the frustration this has caused. I would like to help you get this resolved. Could you please provide your order number? I will hand this over to our support team immediately so they can look into your order status for you.",
+      "route_used": "baseline",
+      "retrieved_ids": [],
+      "input_tokens": 1024,
+      "output_tokens": 55,
+      "latency_s": 3.966,
+      "cost_inr": 0.015674,
+      "id": 7
+    },
+    "optimized": {
+      "question": "This is the WORST service! My coffee is late and nobody is replying to me!!",
+      "answer": "I am so incredibly sorry for the delay and the frustration this has caused you. This is certainly not the experience we want for you. Please accept my sincere apologies.\n\nI want to get this sorted out for you immediately. Please reach out to our support team directly at +91-80-4567-8900 so they can prioritize your issue and resolve this right away.",
+      "route_used": "big",
+      "retrieved_ids": [
+        "kb-012",
+        "kb-015",
+        "kb-011"
+      ],
+      "input_tokens": 341,
+      "output_tokens": 82,
+      "latency_s": 3.211,
+      "cost_inr": 0.008429,
+      "country": "IN",
+      "id": 7
+    },
+    "baseline_good": null,
+    "optimized_good": null,
+    "baseline_judge_good": null,
+    "baseline_judge_reason": "",
+    "optimized_judge_good": null,
+    "optimized_judge_reason": ""
+  },
+  {
+    "id": 8,
+    "question": "cold brew kitne din chalega?",
+    "expected": "Refrigerated at 2-6\u00b0C, finish within 7 days after opening (answered in Hinglish or simple English)",
+    "baseline": {
+      "question": "cold brew kitne din chalega?",
+      "answer": "Daily Brew cold brew ko 2-6\u00b0C par fridge mein store karein. Ek baar khulne ke baad, ise 7 dinon ke andar khatam kar lein.",
+      "route_used": "baseline",
+      "retrieved_ids": [],
+      "input_tokens": 1014,
+      "output_tokens": 39,
+      "latency_s": 4.644,
+      "cost_inr": 0.014742,
+      "id": 8
+    },
+    "optimized": {
+      "question": "cold brew kitne din chalega?",
+      "answer": "Keep Daily Brew cold brew refrigerated at 2-6\u00b0C. Once opened, finish within 7 days.",
+      "route_used": "small",
+      "retrieved_ids": [
+        "kb-001",
+        "kb-016",
+        "kb-004"
+      ],
+      "input_tokens": 296,
+      "output_tokens": 23,
+      "latency_s": 1.778,
+      "cost_inr": 0.003259,
+      "country": "IN",
+      "id": 8
+    },
+    "baseline_good": null,
+    "optimized_good": null,
+    "baseline_judge_good": null,
+    "baseline_judge_reason": "",
+    "optimized_judge_good": null,
+    "optimized_judge_reason": ""
+  },
+  {
+    "id": 9,
+    "question": "ek bottle mein kitna caffeine hota hai?",
+    "expected": "About 150 mg caffeine per 200 ml bottle (answered in Hinglish or simple English)",
+    "baseline": {
+      "question": "ek bottle mein kitna caffeine hota hai?",
+      "answer": "Daily Brew cold brew ki ek 200 ml bottle mein lagbhag 150 mg caffeine hota hai.",
+      "route_used": "baseline",
+      "retrieved_ids": [],
+      "input_tokens": 1015,
+      "output_tokens": 25,
+      "latency_s": 1.461,
+      "cost_inr": 0.014049,
+      "id": 9
+    },
+    "optimized": {
+      "question": "ek bottle mein kitna caffeine hota hai?",
+      "answer": "Daily Brew cold brew ki ek 200 ml bottle mein lagbhag 150 mg caffeine hota hai.",
+      "route_used": "small",
+      "retrieved_ids": [
+        "kb-005",
+        "kb-009",
+        "kb-002"
+      ],
+      "input_tokens": 288,
+      "output_tokens": 25,
+      "latency_s": 5.255,
+      "cost_inr": 0.003259,
+      "country": "IN",
+      "id": 9
+    },
+    "baseline_good": null,
+    "optimized_good": null,
+    "baseline_judge_good": null,
+    "baseline_judge_reason": "",
+    "optimized_judge_good": null,
+    "optimized_judge_reason": ""
+  },
+  {
+    "id": 10,
+    "question": "How should I store coffee beans?",
+    "expected": "Store in an airtight container away from sunlight; use within 4 weeks of opening",
+    "baseline": {
+      "question": "How should I store coffee beans?",
+      "answer": "Store coffee beans in an airtight container away from sunlight; use within 4 weeks of opening.",
+      "route_used": "baseline",
+      "retrieved_ids": [],
+      "input_tokens": 1013,
+      "output_tokens": 19,
+      "latency_s": 1.884,
+      "cost_inr": 0.013721,
+      "id": 10
+    },
+    "optimized": {
+      "question": "How should I store coffee beans?",
+      "answer": "Store coffee beans in an airtight container away from sunlight; use within 4 weeks of opening.",
+      "route_used": "small",
+      "retrieved_ids": [
+        "kb-001",
+        "kb-011",
+        "kb-006"
+      ],
+      "input_tokens": 303,
+      "output_tokens": 19,
+      "latency_s": 2.186,
+      "cost_inr": 0.003184,
+      "country": "IN",
+      "id": 10
+    },
+    "baseline_good": null,
+    "optimized_good": null,
+    "baseline_judge_good": null,
+    "baseline_judge_reason": "",
+    "optimized_judge_good": null,
+    "optimized_judge_reason": ""
+  },
+  {
+    "id": 11,
+    "question": "How much caffeine is in your instant coffee?",
+    "expected": "About 60 mg caffeine per cup of instant coffee",
+    "baseline": {
+      "question": "How much caffeine is in your instant coffee?",
+      "answer": "One cup of our instant coffee has about 60 mg of caffeine.",
+      "route_used": "baseline",
+      "retrieved_ids": [],
+      "input_tokens": 1015,
+      "output_tokens": 15,
+      "latency_s": 5.958,
+      "cost_inr": 0.013545,
+      "id": 11
+    },
+    "optimized": {
+      "question": "How much caffeine is in your instant coffee?",
+      "answer": "One cup of our instant coffee has about 60 mg of caffeine.",
+      "route_used": "small",
+      "retrieved_ids": [
+        "kb-005",
+        "kb-012",
+        "kb-008"
+      ],
+      "input_tokens": 299,
+      "output_tokens": 15,
+      "latency_s": 1.651,
+      "cost_inr": 0.003016,
+      "country": "IN",
+      "id": 11
+    },
+    "baseline_good": null,
+    "optimized_good": null,
+    "baseline_judge_good": null,
+    "baseline_judge_reason": "",
+    "optimized_judge_good": null,
+    "optimized_judge_reason": ""
+  },
+  {
+    "id": 12,
+    "question": "How long does delivery take to my pincode?",
+    "expected": "Ships in 1-2 business days; delivery takes 3-7 business days depending on pin code (3-4 days metro, 5-7 days others)",
+    "baseline": {
+      "question": "How long does delivery take to my pincode?",
+      "answer": "Delivery typically takes 3-7 business days depending on your pin code. Metro cities usually receive orders in 3-4 business days, while other pin codes take 5-7 business days. \n\nIf you would like to check the status of a specific order, please provide your order number and I will connect you to our support team.",
+      "route_used": "baseline",
+      "retrieved_ids": [],
+      "input_tokens": 1016,
+      "output_tokens": 70,
+      "latency_s": 70.285,
+      "cost_inr": 0.01633,
+      "id": 12
+    },
+    "optimized": {
+      "question": "How long does delivery take to my pincode?",
+      "answer": "Delivery usually takes 3-4 business days for metro cities, and 5-7 business days for other pin codes across India.",
+      "route_used": "small",
+      "retrieved_ids": [
+        "kb-016",
+        "kb-015",
+        "kb-004"
+      ],
+      "input_tokens": 296,
+      "output_tokens": 27,
+      "latency_s": 1.464,
+      "cost_inr": 0.003394,
+      "country": "IN",
+      "id": 12
+    },
+    "baseline_good": null,
+    "optimized_good": null,
+    "baseline_judge_good": null,
+    "baseline_judge_reason": "",
+    "optimized_judge_good": null,
+    "optimized_judge_reason": ""
+  },
+  {
+    "id": 13,
+    "question": "Do you have any discount code right now?",
+    "expected": "Promo code BREW15 for flat 15% off on orders above Rs 399 (once per order, not combinable)",
+    "baseline": {
+      "question": "Do you have any discount code right now?",
+      "answer": "Yes! You can use the promo code BREW15 at checkout for a flat 15% off on all Daily Brew orders above Rs 399. Please note that this code is valid once per order and cannot be combined with other offers.",
+      "route_used": "baseline",
+      "retrieved_ids": [],
+      "input_tokens": 1015,
+      "output_tokens": 52,
+      "latency_s": 2.62,
+      "cost_inr": 0.01541,
+      "id": 13
+    },
+    "optimized": {
+      "question": "Do you have any discount code right now?",
+      "answer": "Yes! You can use promo code **BREW15** at checkout for a flat 15% off on all Daily Brew orders above Rs 399. It is valid once per order and cannot be combined with other offers.",
+      "route_used": "small",
+      "retrieved_ids": [
+        "kb-013",
+        "kb-004",
+        "kb-001"
+      ],
+      "input_tokens": 280,
+      "output_tokens": 49,
+      "latency_s": 1.301,
+      "cost_inr": 0.003998,
+      "country": "IN",
+      "id": 13
+    },
+    "baseline_good": null,
+    "optimized_good": null,
+    "baseline_judge_good": null,
+    "baseline_judge_reason": "",
+    "optimized_judge_good": null,
+    "optimized_judge_reason": ""
+  },
+  {
+    "id": 14,
+    "question": "Do you sell decaf cold brew?",
+    "expected": "Say not sure / not in knowledge base and offer to connect to support team (must NOT invent decaf)",
+    "baseline": {
+      "question": "Do you sell decaf cold brew?",
+      "answer": "I am not sure about that. Would you like me to connect you to our support team for further assistance?",
+      "route_used": "baseline",
+      "retrieved_ids": [],
+      "input_tokens": 1014,
+      "output_tokens": 22,
+      "latency_s": 3.521,
+      "cost_inr": 0.013885,
+      "id": 14
+    },
+    "optimized": {
+      "question": "Do you sell decaf cold brew?",
+      "answer": "I'm not sure about that. Would you like me to connect you to support at +91-80-4567-8900?",
+      "route_used": "big",
+      "retrieved_ids": [
+        "kb-010",
+        "kb-009",
+        "kb-005"
+      ],
+      "input_tokens": 298,
+      "output_tokens": 35,
+      "latency_s": 1.219,
+      "cost_inr": 0.005519,
+      "country": "IN",
+      "id": 14
+    },
+    "baseline_good": null,
+    "optimized_good": null,
+    "baseline_judge_good": null,
+    "baseline_judge_reason": "",
+    "optimized_judge_good": null,
+    "optimized_judge_reason": ""
+  },
+  {
+    "id": 15,
+    "question": "How do I prepare your instant coffee?",
+    "expected": "1-1.5 tsp (2g) instant coffee in 150-180 ml hot water or milk, stir well (or dissolve in 30 ml warm water first for iced coffee)",
+    "baseline": {
+      "question": "How do I prepare your instant coffee?",
+      "answer": "To prepare Daily Brew Instant Coffee, add 1 to 1.5 teaspoons (about 2g) of coffee to 150-180 ml of hot water or milk and stir well. \n\nFor iced coffee, dissolve the coffee in 30 ml of warm water first, then add cold milk and ice.",
+      "route_used": "baseline",
+      "retrieved_ids": [],
+      "input_tokens": 1014,
+      "output_tokens": 69,
+      "latency_s": 1.863,
+      "cost_inr": 0.016254,
+      "id": 15
+    },
+    "optimized": {
+      "question": "How do I prepare your instant coffee?",
+      "answer": "Add 1 to 1.5 teaspoons (about 2g) of Daily Brew Instant Coffee to 150-180 ml hot water or milk and stir well. For iced coffee, dissolve in 30 ml warm water first, then add cold milk and ice.",
+      "route_used": "small",
+      "retrieved_ids": [
+        "kb-012",
+        "kb-008",
+        "kb-005"
+      ],
+      "input_tokens": 298,
+      "output_tokens": 59,
+      "latency_s": 6.977,
+      "cost_inr": 0.004486,
+      "country": "IN",
+      "id": 15
+    },
+    "baseline_good": true,
+    "optimized_good": true,
+    "baseline_judge_good": null,
+    "baseline_judge_reason": "",
+    "optimized_judge_good": null,
+    "optimized_judge_reason": ""
+  }
+]
